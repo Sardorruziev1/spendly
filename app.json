@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Spendly",
+    "slug": "spendly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "android": {
+      "package": "com.spendly.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7bc3e310-9625-48a1-b5f3-1b11ba6b8e17"
+      }
+    }
+  }
+}
