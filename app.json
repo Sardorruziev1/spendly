@@ -2,14 +2,24 @@
   "expo": {
     "name": "Spendly",
     "slug": "spendly",
-    "version": "1.0.0",
+    "version": "1.0.3",
     "orientation": "portrait",
-    "platforms": [
-      "ios",
-      "android"
-    ],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
     "android": {
-      "package": "com.spendly.app"
+      "package": "com.spendly.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0A"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.spendly.app",
+      "icon": "./assets/icon.png"
     },
     "extra": {
       "eas": {
